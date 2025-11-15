@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="../fontawesome/css/all.css">
+</head>
+<body>
+    <div class="container-nav">
+        <div class="nav-text">
+            <h1><a href="../index.html">Bagus Fakhry Azzam</a></h1>
+        </div>
+        <div class="nav-list hidden" id="nav-list">
+          <ul>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="menu-list" id="menu-list">
+          <i class="fas fa-list"></i>
+        </div>
+      </div>
+    </div>
+    <div class="contact-flex">
+        <div class="contact-info">
+            <h1>Contact</h1>
+            <p>Looking forward to hearing from you</p>
+            <h5>phone</h5>
+            <p>123-456-7890</p>
+            <h5>Email</h5>
+            <p>Bagusfakhriazzam@gmail.com</p>
+        </div>
+        <form class="contact-form">
+            <div class="row">
+              <div class="field">
+                <label>First Name *</label>
+                <input type="text" />
+              </div>
+          
+              <div class="field">
+                <label>Last Name *</label>
+                <input type="text" />
+              </div>
+            </div>
+          
+            <div class="row">
+              <div class="field">
+                <label>Email *</label>
+                <input type="email" />
+              </div>
+          
+              <div class="field">
+                <label>Subject</label>
+                <input type="text" />
+              </div>
+            </div>
+          
+            <div class="field full">
+              <label>Message</label>
+              <textarea rows="5"></textarea>
+            </div>
+          
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+    <div class="container-footer">
+        <div class="phone">
+          <h5>Phone</h5>
+          <p>123-456-7890</p>
+        </div>
+        <div class="email">
+          <h5>Email</h5>
+          <p>Bagusfakhriazzam@gmail.com</p>
+        </div>
+        <div class="followme">
+          <h5>Follow Me</h5>
+          <p>In <i class="fab fa-instagram"></i></p>
+        </div>
+        <div class="watermark">
+          <p>&copy; 2035 By Bagus Fakhry Azzam.</p>
+        </div>
+    </div>
+    <script>
+        const menuList = document.getElementById("menu-list");
+        const navList = document.getElementById("nav-list");
+  
+        menuList.addEventListener("click", function () {
+          navList.classList.toggle("hidden");
+        });
+      </script>
+</body>
+</html>

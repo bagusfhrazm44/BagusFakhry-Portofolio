@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bagus Fakhry Azzam</title>
+    <link rel="stylesheet" href="fontawesome/css/all.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container-nav">
+      <div class="nav-text">
+        <h1>Bagus Fakhry Azzam</h1>
+      </div>
+      <div class="nav-list hidden" id="nav-list">
+        <ul>
+          <li><a href="pages/resume.html">Resume</a></li>
+          <li><a href="pages/project.html">Project</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="menu-list" id="menu-list">
+        <i class="fas fa-list"></i>
+      </div>
+    </div>
+    <div class="hero-flex">
+      <div class="gambar"></div>
+      <div class="text-hero">
+        <h1>Hello</h1>
+        <h4>A Bit About Me</h4>
+        <p>I'm a paragraph. Click here to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you.</p>
+        <div class="flex-bullet">
+          <div class="resume"><p>Resume</p></div>
+          <div class="project"><p>Projects</p></div>
+          <div class="contact"><p>Contact</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="container-footer">
+      <div class="phone">
+        <h5>Phone</h5>
+        <p>123-456-7890</p>
+      </div>
+      <div class="email">
+        <h5>Email</h5>
+        <p>Bagusfakhriazzam@gmail.com</p>
+      </div>
+      <div class="followme">
+        <h5>Follow Me</h5>
+        <p>In <i class="fab fa-instagram"></i></p>
+      </div>
+      <div class="watermark">
+        <p>&copy; 2035 By Bagus Fakhry Azzam.</p>
+      </div>
+    </div>
+    <script>
+      const menuList = document.getElementById("menu-list");
+      const navList = document.getElementById("nav-list");
+
+      menuList.addEventListener("click", function () {
+        navList.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,271 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(228, 227, 227);
+}
+.container-nav {
+  padding: 10px;
+  margin: 0 auto;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-text h1 a {
+  text-decoration: none;
+  color: black;
+}
+.nav-text h1 a:hover {
+  cursor: default;
+}
+.nav-list ul {
+  list-style: none;
+  display: flex;
+}
+.nav-list ul li {
+  display: inline;
+  padding: 10px;
+  margin: 10px;
+}
+.nav-list ul li a {
+  text-decoration: none;
+  color: grey;
+  font-size: 12pt;
+}
+.container-nav ul li a:hover {
+  color: rgb(196, 179, 147);
+}
+.resume-text {
+  padding-top: 50px;
+  margin-left: 87px;
+}
+.workex-flex {
+  border-bottom: 1px solid rgb(168, 165, 165);
+  display: flex;
+  justify-content: space-between;
+  padding-left: 87px;
+  padding-top: 60px;
+  height: 70vh;
+}
+.workex-caption-flex {
+  display: flex;
+  flex-wrap: wrap;
+  width: 1000px;
+  justify-content: space-evenly;
+  padding-left: 50px;
+}
+.present {
+  width: 400px;
+  text-align: end;
+  margin: 10px;
+}
+.caption {
+  width: 300px;
+  margin: 10px;
+}
+.caption h4 {
+  font-size: 16pt;
+}
+.education-flex {
+  border-bottom: 1px solid rgb(168, 165, 165);
+  display: flex;
+  justify-content: space-between;
+  padding-left: 87px;
+  padding-top: 60px;
+  height: 70vh;
+}
+.edu-caption-flex {
+  display: flex;
+  flex-wrap: wrap;
+  width: 1000px;
+  justify-content: space-evenly;
+  padding-left: 50px;
+}
+.year {
+  width: 400px;
+  text-align: end;
+  margin: 10px;
+}
+.caption-edu {
+  width: 300px;
+  margin: 10px;
+}
+.skill-flex {
+  border-bottom: 1px solid rgb(168, 165, 165);
+  display: flex;
+  justify-content: space-between;
+  padding-left: 87px;
+  padding-top: 60px;
+  height: 70vh;
+}
+.skill-list-flex {
+  display: flex;
+  padding-right: 87px;
+}
+.list ul li {
+  width: 300px;
+  margin: 20px 0;
+}
+.container-footer {
+  display: flex;
+  padding: 50px;
+  gap: 250px;
+}
+.phone h5,
+.email h5,
+.followme h5 {
+  font-size: 14pt;
+}
+.menu-list {
+  display: none;
+}
+/* phone */
+@media only screen and (max-width: 600px) {
+  .nav-list ul {
+    flex-direction: column;
+  }
+  .hidden {
+    display: none;
+  }
+  .nav-list ul li {
+    margin: 0;
+  }
+  .nav-list ul li a {
+    color: black;
+  }
+  .nav-list ul li:hover {
+    background-color: orange;
+  }
+  .nav-list ul li a:hover {
+    color: black;
+  }
+  .nav-list {
+    background-color: rgb(255, 187, 104);
+    text-align: center;
+    width: 100%;
+    order: 3;
+    position: absolute;
+    top: 50px;
+    right: 3px;
+    left: 3px;
+    z-index: 1;
+  }
+  .menu-list {
+    display: flex;
+    order: 2;
+  }
+  .nav-text h1 {
+    font-size: 14pt;
+  }
+  .container-nav {
+    position: relative;
+    padding: 10px;
+    margin: 0 auto;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .resume-text {
+    padding-top: 20px;
+    margin-left: 30px;
+  }
+  .workex-flex {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    padding-left: 30px;
+    padding-top: 10px;
+    height: 90vh;
+  }
+  .workex-caption-flex {
+    display: flex;
+    flex-wrap: wrap;
+    width: auto;
+    justify-content: start;
+    padding-left: 1px;
+  }
+  .present {
+    width: 200px;
+    text-align: start;
+    margin-top: 10px;
+  }
+  .education-flex {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    padding-left: 30px;
+    padding-top: 10px;
+    height: 65vh;
+    margin-top: 70px;
+  }
+  .edu-caption-flex {
+    display: flex;
+    flex-wrap: wrap;
+    width: auto;
+    justify-content: start;
+    padding-left: 1px;
+  }
+  .year {
+    width: 400px;
+    text-align: start;
+    margin-top: 10px;
+  }
+  .skill-flex {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    padding-left: 30px;
+    padding-top: 10px;
+    height: 50vh;
+    margin-top: 10px;
+  }
+  .skill-list-flex {
+    display: flex;
+    padding-right: 0;
+    justify-content: start;
+    padding-left: 20px;
+  }
+  .list ul li {
+    width: 200px;
+    margin: 20px 0;
+  }
+  .container-footer {
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    gap: 50px;
+  }
+}
+/* tablet */
+@media (min-width: 601px) and (max-width: 800px) {
+  .container-footer {
+    display: flex;
+    gap: 30px;
+  }
+  .present {
+    width: 100px;
+    text-align: start;
+    margin-top: 10px;
+  }
+  .year {
+    width: 100px;
+    text-align: start;
+    margin-top: 5px;
+  }
+  .skill-flex {
+    height: 30vh;
+  }
+  .education-flex {
+    height: 50vh;
+  }
+  .edu-caption-flex {
+    padding-left: 60px;
+  }
+  .caption-edu {
+    margin: 5px;
+  }
+}
